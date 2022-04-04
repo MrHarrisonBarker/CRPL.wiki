@@ -5,4 +5,4 @@
     * [Register copyright](./Register-Work) 
     * [Ownership restructure](./Restructure)
     * [Disputes](./Dispute)
-Search
+    * [Search](./Search)
