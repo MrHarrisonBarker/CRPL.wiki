@@ -1,1 +1,1 @@
-# Account managment
+# Account management
