@@ -1,1 +1,3 @@
-# Disputes
+# Register dispute
+
+# Resolve dispute
