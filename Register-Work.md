@@ -48,7 +48,7 @@ If the work is unique the application will progress to the next stage and can no
 
 ## Sent to blockchain
 
-After clicking sent to blockchain a transaction will be sent, this will take an indeterminate amount of time to be verified.
+After clicking sent to blockchain a transaction will be sent, this will take an indeterminate amount of time to be verified (around 5-10 minutes on Ropsten test network).
 
 <img width="1792" alt="Screenshot 2022-04-04 at 17 51 19" src="https://user-images.githubusercontent.com/1210674/161593955-458b00d8-66b8-4a01-8231-0c9b2e82b516.png">
 
